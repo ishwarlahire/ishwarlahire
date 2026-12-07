@@ -26,7 +26,7 @@
 ## 👨‍💻 About Me
 
 - 💼 Full-Stack Python Developer at The BAAP Company  
-- 🔥 Backend-focused developer (Python + FastAPI + Django + SQL)  
+- 🔥 Backend-focused developer (Python + FastAPI + Django + SQL+ Node.js)  
 - 🧠 Strong in REST APIs, JWT Authentication & Real-time systems  
 - ⚡ Built OTP System (SMS + WhatsApp + Email) using Redis  
 - 🐳 Experience with Docker & scalable backend architecture  
